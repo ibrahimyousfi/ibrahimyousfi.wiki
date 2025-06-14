@@ -1,13 +1,3 @@
-# 📂 Wiki Navigation
-
-- 🏠 [Home](./Home)
-- 📄 [About the Project](./About-the-Project)
-- 🚀 [Getting Started](./Getting-Started)
-- 💻 [Dev & Contribution Guide](./Development-&-Contribution-Guide)
-- 🧰 [Technical Stack](./Technical-Stack)
-- 📚 [Useful Resources](./Useful-Resources)
-
----
 
 ### 🌐 External Links
 
